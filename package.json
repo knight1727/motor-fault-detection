@@ -1,0 +1,9 @@
+{
+  "name": "motor-fault-detection",
+  "version": "1.0.0",
+  "description": "Finds broken rotor bars, load imbalance and bearing faults of an induction motor from one stator current",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node scripts/serve.js", "test": "node --test", "experiments": "node scripts/experiments.js" }
+}
